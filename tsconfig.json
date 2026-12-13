@@ -1,0 +1,21 @@
+{
+    "compilerOptions": {
+        "isolatedModules": true,
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "noEmit": true,
+        "noFallthroughCasesInSwitch": true,
+        "noImplicitOverride": true,
+        "noImplicitReturns": true,
+        "skipLibCheck": true,
+        "strict": true,
+        "target": "esnext",
+        "types": [
+            "node"
+        ],
+        "useDefineForClassFields": false
+    },
+    "include": [
+        "src"
+    ]
+}
